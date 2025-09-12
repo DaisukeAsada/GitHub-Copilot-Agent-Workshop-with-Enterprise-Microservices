@@ -38,6 +38,7 @@ tmp/**/*
 *.swp
 *~.nib
 local.properties
+logs/
 .classpath
 .settings/
 .loadpath
